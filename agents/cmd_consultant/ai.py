@@ -7,7 +7,7 @@ from textwrap import dedent
 from dotenv import load_dotenv
 
 from pydantic_ai import Agent
-from pydantic_ai.models.gemini import GeminiModel
+from pydantic_ai.models.google import GoogleModel
 
 load_dotenv()
 
@@ -42,9 +42,9 @@ class Answer:
 
 
 agent = Agent(
-    model=GeminiModel("gemini-2.5-flash"),
+    GoogleModel("gemini-2.5-flash"),
+    output_type=Answer,
     system_prompt=SYSTEM_PROMPT,
-    result_type=Answer,
 )
 
 

@@ -6,13 +6,13 @@ def extract_json_keys(data: Union[str, dict]) -> list[str]:
     """Extract all keys from a JSON string or dict, including nested keys.
     
     Args:
-	data: JSON string or dict to extract keys from
+    data: JSON string or dict to extract keys from
 
     Returns:
-	List of all unique keys found in the JSON structure
+    List of all unique keys found in the JSON structure
     """
     if isinstance(data, str):
-	data = json.loads(data)
+        data = json.loads(data)
 
     keys = []
     if isinstance(data, dict):
